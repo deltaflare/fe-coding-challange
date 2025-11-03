@@ -2,7 +2,7 @@
 
 ## Objective
 
-This coding challange's objective is implementing a user list page which has a search & filter functionality.
+This coding challange's objective is implementing a user list page which has a filter functionality.
 
 ## Specifications
 
